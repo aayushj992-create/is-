@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--meta information-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Aayush Joshi">
+    <meta name="description" content="Eco Mart offers eco-friendly and responsibly sourced products designed
+     to support sustainable, conscious living.">
+    <meta name="keywords" content="eco-products, bamboo made, enviroment friendly, daily use, nature preservation, sutainable products">
+    <!--external css file linking-->
+    <link rel="stylesheet" href="CSS/style.css">
+    <!--page title-->
+    <title>Home</title>
+    <link rel="icon"  href="images/Logo/eco2.png">
+</head>
+
+<!--start of internal CSS-->
+<style>
+
+  /* BANNER */
+  .banner{
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  }
+
+  /* adjusted the size of banner */
+  .bannerimg{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  }
+
+  /* adjusted the contents of banner */
+  .bannercontent{
+  position: absolute;
+  top: 180px;
+  left: 60px;
+  width: 650px;
+  background: rgba(255,255,255,0.8);
+  padding: 25px;
+  border-radius: 10px;
+  }
+
+  /*adjusted the text in the banner*/
+  .bannercontent h1{
+  font-size: 60px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+  font-weight: bold;
+  }
+
+  /*adjusted the text in the banner*/
+  .bannercontent p{
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+  }
+
+  /* adjusted the button styling and position*/
+  .bannercontent button{
+  padding: 12px 28px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 30px;
+  background: #4caf50;
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 50px 10px rgba(0,0,0,0.25);
+  }
+
+  /*added hovering effect*/
+  .bannercontent button:hover{
+  background: #3e8e41;
+  }
+
+  /* BEST SELLERS */
+  .bestsellerssection{
+  padding: 60px;
+  }
+
+  /* ajusted texts in the best seller section*/
+  .bestsellerssection h2{
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 40px;
+  }
+
+  /*adjusted best seller area*/
+  .best-sellers{
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  gap: 25px;
+  }
+
+
+  /* CARD */
+  .box{
+  position: relative;
+  overflow: hidden;
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  text-decoration: none;
+  background: #fff;
+  overflow: hidden;
+  transform:0.3s ease;
+  box-shadow :0.3s ease;
+  }
+
+  /* IMAGE */
+  .box img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  }
+
+  /* PRODUCT NAME */
+  .product-name{
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 12px;
+  background: rgba(255,255,255,0.9);
+  text-align: center;
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+  }
+
+  /* HOVER EFFECT */
+  .box:hover{
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  transition-delay: 0.1s;
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.18);
+  }
+
+  /* text colour to the hover effect*/
+  .box:hover .product-name{
+  color: #4caf50;
+  }
+
+  /*adjusted the products*/
+  .productssection{
+  padding: 60px;
+  }
+
+  /*adjusted the text*/
+  .productssection h2{
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 40px;
+  }
+
+  /* product section*/
+  .products{
+  width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  gap: 25px;
+  }
+
+  /* CARD */
+  .productcard{
+  background: #fff;
+  background-color: #333;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  height: 200px;
+  width: 256.5px;
+  }
+
+  /* IMAGE */
+  .productcard img{
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  }
+
+  /* NAME */
+  .productcard p{
+  text-align: center;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  background-color: rgba(255, 252, 252, 0.9);
+  }
+
+  /* HOVER EFFECT */
+  .productcard:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  }
+
+  /*adjusted blog area*/
+  .blogSection{
+  padding: 60px;
+  }
+
+  /*adjusted heading text*/
+  .blogSection h2{
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 35px;
+  }
+
+  /*adjusted the blog area*/
+  .blog{
+  width: 1800px;
+  margin: 0 auto;
+  overflow: hidden;
+  }
+
+  /* Blog card */
+  .blogbox{
+  float: left;
+  width: 33%;
+  min-height: 160px;
+  padding: 20px;
+  background: #fff;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+  transition: 0.3s;
+  margin-left: 20px;
+  }
+
+  /* hover effect */
+  .blogbox:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.18);
+  }
+
+  /* title */
+  .blogbox h3{
+  font-size: 20px;
+  margin-bottom: 10px;
+  }
+
+  /* description */
+  .blogbox p{
+  font-size: 14px;
+  line-height: 1.6;
+  color: #444;
+  }
+
+  /*changed cursor layout*/
+  .learn{
+  background: none;
+  border: none;
+  cursor: pointer;
+  } 
+
+  /*adjusted the styling of the anchor tag text*/
+  .productcard a{
+  text-decoration: none;
+  color:#333
+  }
+
+  /*adjusted the styling of the anchor tag text inside button*/
+  button a{
+  text-decoration: none;
+  color: #000000;
+  }
+</style><!--end of internal style-->
+
+ <!--start of the body-->
+<body>
+  <nav>
+    <!-- ================= TOP NAVBAR ================= -->
+    <header class="navbar">
+      <!-- LEFT -->
+        <div class="nav-left">
+            <span class="logo">
+              <a href="index.html"><img src="images/Logo/eco.svg" alt="EcoMart Logo"></a>  
+            </span>
+
+            <span class="location">
+                <img src="images/icons/location-svgrepo-com.svg" class="icon-img" alt="Location">
+                Delivery Location
+            </span>
+        </div>
+
+        <div class="nav-center">
+            <input type="text" placeholder="search">
+        </div>
+
+
+        <div class="nav-right">
+          
+              <div class="nav-icon">
+                <img src="images/icons/heart-svgrepo-com.svg" class="icon-img" alt="Wishlist">
+                <span>Wishlist</span>
+              </div>
+
+            <div class="nav-icon">
+                <img src="images/icons/cart-shopping-svgrepo-com.svg" class="icon-img" alt="Cart">
+                <span>My Cart</span>
+            </div>
+
+            <div class="nav-icon">
+                <img src="images/icons/profile-round-1342-svgrepo-com.svg" class="icon-img" alt="Profile">
+                <span>My Profile</span>
+            </div>
+
+        </div>
+
+      </header>
+  </nav>
+
+  <!-- ================= BOTTOM MENU ================= -->
+  <nav class="menu">
+    <a href="index.html">Home</a>
+    <div class="dropdown">
+      <a href="Pages/HTML/Product.html">Products</a>
+      <div class="dropdown-content">
+        <a href="Pages/Products/Bamboobrush.html">Bamboo Brush</a>
+        <a href="Pages/Products/totteBag.html">Tote Bags</a>
+        <a href="Pages/Products/kitchenUtensils.html">Kitchen Utensils</a>
+      </div>
+    </div>
+        <a href="Pages/HTML/Research.html">Research</a>
+        <a href="Pages/HTML/Blog.html">Blog</a>
+        <a href="Pages/HTML/About us.html">About Us</a>
+        <a href="Pages/HTML/Contactus.html">Contact Us</a>
+    <!-- Moon SVG -->
+    <button class="theme_button" onclick="themechange()" >
+      <img src="images/icons/sun.svg" class="icon-img-theme" alt="Theme" id="theme1">
+      <img src="images/icons/moon.svg" class="icon-img-theme" alt="Theme" id="theme2">
+   </button>
+  </nav>   
+
+
+  <!-- BANNER -->
+  <section class="banner">
+    <div id="img">
+    <img class="bannerimg" src="images/Hero banner/banner.png" alt="EcoMart Banner">
+      </div>
+    <div class="bannercontent">
+      <h1>
+        Discover Eco-<br>
+        Friendly Products
+      </h1>
+
+      <p>
+        Shop eco-friendly and responsibly sourced products designed for conscious living.
+        At Eco Mart, we bring you sustainable everyday essentials that are better for you
+        and kinder to the planet—making green choices simple and accessible.
+      </p>
+
+      <button><a href="Pages/HTML/Product.html" style="text-decoration: none; color: white;">Shop Now</a></button>
+
+    </div>
+  </section>
+
+  <section class="bestsellerssection">
+  <h2>Best Sellers</h2>
+
+    <div class="best-sellers">
+
+      <a href="Pages/Products/kitchenUtensils.html" class="box">
+        <img src="images/Product image/Utensil Pictures/cut1.jpg" alt="Bamboo Cutlery Set">
+        <span class="product-name">Bamboo Cutlery Set</span>
+      </a>
+
+      <a href="Pages/Products/kitchenUtensils.html" class="box">
+        <img src="images/Product image/bamboo products/coster.jpeg" alt="Wooden Coasters">
+        <span class="product-name">Wooden Coasters</span>
+      </a>
+
+      <a href="Pages/Products/kitchenUtensils.html" class="box tall">
+        <img src="images/Product image/bamboo products/lanturn.jpeg" alt="Eco Lantern">
+        <span class="product-name">Eco Lantern</span>
+      </a>
+      
+      <a href="Pages/Products/totteBag.html" class="box wide">
+        <img src="images/Product image/Totte bag Pictures/totte3.jpg" alt="Totte bag">
+        <span class="product-name">Totte Bag</span>
+        
+      </a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <section class="productssection">
+      <h2>Our Products</h2>
+
+      <div class="products">
+          <div class="productcard">
+            <a href="Pages/Products/Bamboobrush.html">
+              <img src="images/Product image/Bamboo brush picture/brush2.jpg" alt="Bamboo Bottle">
+              <p>Brush</p>
+              </a>
+          </div>
+
+          <div class="productcard">
+            <a href="Pages/Products/totteBag.html">
+              <img src="images/Product image/Totte bag Pictures/totte4.1.jpg" alt="Eco Soap">
+              <p>Totte Bags</p>
+              </a>
+          </div>
+
+          <div class="productcard">
+            <a href="Pages/Products/kitchenUtensils.html">
+              <img src="images/Product image/Utensil Pictures/cut1.jpg" alt="Reusable Bag">
+              <p>Kitchen Utensils</p>
+              </a>
+          </div>
+
+          <div class="productcard">
+            <a href="Pages/Products/kitchenUtensils.html">
+              <img src="images/Product image/Utensil Pictures/basket2.jpg" alt="Wooden Brush">
+              <p>Basket</p>
+              </a>
+          </div>
+      </div>
+  </section>
+
+
+  <!-- BLOG -->
+  <section class="blogSection">
+    <h2>Blog Post</h2>
+
+    <div class="blog">
+      <div class="blogbox">
+        <h3>ABOUT TECHNOLOGY</h3>
+        <p>Technology plays an important role in making our daily lives easier 
+          while also helping the environment. At EcoMart, technology is used to....<button class="learn"><a href="Pages/HTML/Blog.html">Learn more</a></button></p>
+      </div>
+
+      <div class="blogbox">
+        <h3>POSITIVE IMPACT OF TECHNOLOGY</h3>
+        <p>Technology has brought many positive changes to our daily lives by 
+          making tasks faster and more efficient. It helps people communicate....<button class="learn"><a href="Pages/HTML/Blog.html">Learn more</a></button></p>
+      </div>
+
+      <div class="blogbox">
+        <h3>NEGATIVE IMPACT OF TECHNOLOGY</h3>
+        <p>Despite its many benefits, technology also has some negative impacts on
+          society. Excessive use of digital devices can lead to health....<button class="learn"><a href="Pages/HTML/Blog.html">Learn more</a></button></p>
+      </div>
+
+      <div class="blogbox">
+        <h3>HOW DOES TECHNOLOGY BOOST SUSTAINABLE PRODUCTS SALES?</h3>
+        <p>Technology helps people find and buy eco-friendly products quickly. 
+          Online shops and apps also...<button class="learn"><a href="Pages/HTML/Blog.html">Learn more</a></button></p>
+      </div>
+    </div>
+  </section>
+  
+  <!--internal JavaScript-->
+  <script>//slider function of the banner images
+    var images=['images/Hero banner/banner2.jpg','images/Hero banner/banner3.jpg','images/Hero banner/banner.png'];//list of array of images were provided
+    var x=0;  //gave initial value
+    var img=document.getElementById('img');   //acquire image
+    setInterval(banner,2000)              //set the timer for changing image
+    function banner(){                  //slider function of the banner images
+      img.innerHTML="<img src='"+images[x]+"'>";    //change the whole inner Html of the id img
+      x=x+1;                        //increase value after each change
+      if(x>=images.length)          //compare the length if greater then decrease again to 0
+    {
+      x=0;
+    }
+    } 
+  </script><!--internal JavaScript end-->
+
+<!--external JavaScript start-->
+<script src="Javascript/script.js">
+</script>
+<!--external JavaScript end-->
+</body>
+
+
+<!--Footer start-->
+<footer>
+  <div class="footer_main">
+    <div class="footer">
+      <div class="logo">
+        <img src="images/Logo/eco.svg" alt="EcoMart Logo">
+        <div class="slogan">
+          <p>
+            Eco Mart offers eco-friendly and responsibly sourced products designed to support sustainable, conscious living.
+          </p>
+        </div>
+      </div>
+      <div class="our-store">
+        <p class="footer-title">Our Store</p>
+        <div class="sites">
+          <a href="index.html">Home</a>
+          <a href="Pages/HTML/Product.html">Products</a>
+          <a href="Pages/HTML/Research.html">Research</a>
+          <a href="Pages/HTML/Blog.html">Blog</a>
+          <a href="Pages/HTML/About us.html">About Us</a>
+          <a href="Pages/HTML/Contactus.html">Contact Us</a>
+        </div>
+      </div>
+      <div class="follow">
+        <p class="footer-title">Follow us</p>
+        <div class="follow-us">
+          <a href="#"><img src="images/icons/instagram.svg" alt="instagram-icon"></a>
+          <a href="#"><img src="images/icons/facebook.svg" alt="facebook-icon"></a>
+          <a href="#"><img src="images/icons/x.svg" alt="X-icon"></a>
+          <a href="#"><img src="images/icons/youtube.svg" alt="youtube-icon"></a>
+        </div>
+      </div>
+      <div class="in_touch">
+        <p class="footer-title">Get in touch</p>
+        <div class="contact_box">
+          <div class="contact_area">
+            <img src="images/icons/phone.svg" class="icon-img" alt="phoneNumber">
+            <span class="space">+977 9764569108</span>
+          </div>
+          <div class="contact_area">
+            <img src="images/icons/mail.svg" class="icon-img" alt="e-mail">
+            <span class="space">ecomart2026@gmail.com</span>
+          </div>
+          <div class="contact_area">
+            <img src="images/icons/location-svgrepo-com.svg" class="icon-img" alt="location">
+            <span class="space">Kamal Margha, Kathmandu 44600</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="policy_area">
+      <div class="policy">Privacy Policy | Terms of Use | Sales and Refunds | Legal | Site Map</div>
+      <div class="copyright">©2026 Ecomart</div>
+    </div>
+  </div>
+</footer>
+</html>
